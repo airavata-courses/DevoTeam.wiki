@@ -15,6 +15,6 @@ We wish to use Istio as a service mesh to tackle all the listed problems in the 
 ## Implementation plan
 1) Use sidecar proxies and evaluate the effect on the robustness of the system.
 2) Use Istio's features such as Kiali, Grafana & Jaegar.
-3) Use Istio's capability to incorporate TLS and the effect on the attacks.
+3) Use Istio's capability to incorporate TLS and validate the security effect by trying to make man in the middle attacks.
 4) Demonstrate the ease with which Canary deployments are possible using Istio. 
 
