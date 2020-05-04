@@ -98,3 +98,20 @@ Based on our evaluations we conclude the following:
 1) Istio is not a service mesh that can be directly applied to an existing Distributed system without making a few changes. We had to make changes to our codebase and containers to make it work. If you look at https://github.com/airavata-courses/DevoTeam/issues/67 it really explains how adding another layer makes things crash the way our rabbit server became unavailable. Another issue we faced was the API gateway not connecting to redis and failing intermittently. If you look at the comments of https://github.com/airavata-courses/DevoTeam/issues/65 we need to think about the service mesh implementation when coding our services. But I do agree that other than these issues it was very straight forward to inject envoy proxies as side-cars to each service. With increasing components and scaling demands coding a system thinking of it being potentially integrated with a service mesh is understandable.
 2) In terms of observability and traffic management we conclude that istio did help us visualise and understand our system better. We tested it with Jmeter and observed better results. Please check them at https://github.com/airavata-courses/DevoTeam/blob/Develop/Jmeter.md and check https://github.com/airavata-courses/DevoTeam/issues/66 for the analysis.
 3) In terms of security we are still looking into JWT token access in detail. What we conclude based on our learning is that although Istio can give a lot of security benefits we're not sure how any real world application Development team would feel about it. Although they might use it they would not rely on it completely and add security features internally as well. https://www.sdxcentral.com/articles/news/istio-security-bug-found-quickly-squashed/2020/02/ was an interesting read related to this issue.
+
+
+### Contributions:
+Sumant Gaopande(Invictus17):
+- Installing Istio, Injecting envoy proxies, testing the system:  
+https://github.com/airavata-courses/DevoTeam/issues/58
+- Handling API and rabbitmq crashes induced by injecting side-cars:  
+https://github.com/airavata-courses/DevoTeam/issues/65  
+https://github.com/airavata-courses/DevoTeam/issues/67  
+Configuring Kiali and Grafana dashboards:  
+https://github.com/airavata-courses/DevoTeam/issues/62   
+https://github.com/airavata-courses/DevoTeam/issues/63  
+Canary deployment with Istio:  
+https://github.com/airavata-courses/DevoTeam/issues/64  
+Jmeter testing - observing backend behaviour and replication  
+https://github.com/airavata-courses/DevoTeam/issues/66  
+Exploring security with istiohttps://github.com/airavata-courses/DevoTeam/issues/68
