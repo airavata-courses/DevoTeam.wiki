@@ -119,6 +119,12 @@ https://github.com/airavata-courses/DevoTeam/issues/66
 https://github.com/airavata-courses/DevoTeam/issues/68  
   
 Sainath Parakala(sainathpv)
+- Performed end-to-end testing using Apache JMeter to verify the full functionality of the system deployed on Jetstream.
+  https://github.com/airavata-courses/DevoTeam/issues/66#issuecomment-623200155
+- Recorded the performance of the system under improved conditions with Istio service mesh technology and observed a 
+  significant performance gain in reliability and load handling for replicas 1 and 3.
+- Installed Apache Airavata on locally and experimented whether Istio can offer added benefits (such as improved Traffic 
+  management and fortifying existing security layer) by installing it alongside the existing containers. 
 
 Manuja Bandal (Manuja-B)
 - Created new kubernetes to cluster to test istio's capabilities
