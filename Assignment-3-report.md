@@ -125,6 +125,7 @@ Sainath Parakala(sainathpv)
   significant performance gain in reliability and load handling for replicas 1 and 3.
 - Installed Apache Airavata on locally and experimented whether Istio can offer added benefits (such as improved Traffic 
   management and fortifying existing security layer) by installing it alongside the existing containers. 
+  https://github.com/airavata-courses/DevoTeam/issues/70#issue-611584665
 
 Manuja Bandal (Manuja-B)
 - Created new kubernetes to cluster to test istio's capabilities
