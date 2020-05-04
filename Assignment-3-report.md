@@ -125,5 +125,6 @@ Manuja Bandal (Manuja-B)
 - Installion of istio, injection and testing of application using istio proxies
 https://github.com/airavata-courses/DevoTeam/issues/59
 https://github.com/airavata-courses/DevoTeam/issues/60
-- Exploring security with istion
+- Configuration of Kiali dashboard
+- Exploring security with istio
 https://github.com/airavata-courses/DevoTeam/issues/61
