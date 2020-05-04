@@ -27,7 +27,8 @@ https://www.youtube.com/watch?v=9CQ0PMiOGhg&t=923s
 
 ## Methodology, Implementation & Evaluation:
 ### We started with configuring Istio to our system on Jetstream and exposing Grafana and Kiali dashboards:
-system url: http://149.165.169.244:31515/  
+system url: http://149.165.169.244:31515/    
+Branch: Development
 - Please find our installation documentation in the Develop branch ReadMe: https://github.com/airavata-courses/DevoTeam/blob/Develop/README.md
 - Kiali: http://149.165.169.244:32351/kiali/  
 Kiali login credentials:  
@@ -124,5 +125,5 @@ Manuja Bandal (Manuja-B)
 - Installion of istio, injection and testing of application using istio proxies
 https://github.com/airavata-courses/DevoTeam/issues/59
 https://github.com/airavata-courses/DevoTeam/issues/60
-- Exploring security with istio
+- Exploring security with istion
 https://github.com/airavata-courses/DevoTeam/issues/61
