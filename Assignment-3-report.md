@@ -107,12 +107,12 @@ https://github.com/airavata-courses/DevoTeam/issues/58
 - Handling API and rabbitmq crashes induced by injecting side-cars:  
 https://github.com/airavata-courses/DevoTeam/issues/65  
 https://github.com/airavata-courses/DevoTeam/issues/67  
-Configuring Kiali and Grafana dashboards:  
+- Configuring Kiali and Grafana dashboards:  
 https://github.com/airavata-courses/DevoTeam/issues/62   
 https://github.com/airavata-courses/DevoTeam/issues/63  
-Canary deployment with Istio:  
+- Canary deployment with Istio:  
 https://github.com/airavata-courses/DevoTeam/issues/64  
-Jmeter testing - observing backend behaviour and replication  
+- Jmeter testing - observing backend behaviour and replication  
 https://github.com/airavata-courses/DevoTeam/issues/66  
-Exploring security with istio  
+- Exploring security with istio  
 https://github.com/airavata-courses/DevoTeam/issues/68
