@@ -124,7 +124,9 @@ Manuja Bandal (Manuja-B)
 - Created new kubernetes to cluster to test istio's capabilities
 - Installion of istio, injection and testing of application using istio proxies
 https://github.com/airavata-courses/DevoTeam/issues/59
+
 https://github.com/airavata-courses/DevoTeam/issues/60
 - Configuration of Kiali dashboard
 - Exploring security with istio
+
 https://github.com/airavata-courses/DevoTeam/issues/61
