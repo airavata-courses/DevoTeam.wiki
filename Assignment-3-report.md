@@ -119,5 +119,10 @@ https://github.com/airavata-courses/DevoTeam/issues/68
   
 Sainath Parakala(sainathpv)
 
-Manuja Bandal(Manuja-B)
-
+Manuja Bandal (Manuja-B)
+- Created new kubernetes to cluster to test istio's capabilities
+- Installion of istio, injection and testing of application using istio proxies
+https://github.com/airavata-courses/DevoTeam/issues/59
+https://github.com/airavata-courses/DevoTeam/issues/60
+- Exploring security with istion
+https://github.com/airavata-courses/DevoTeam/issues/61
